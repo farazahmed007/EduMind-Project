@@ -1,0 +1,19 @@
+question,difficulty,group_id,source,rationale
+Define the power set of a set A.,Easy,set_theory_3,"Discrete Mathematics, PDF page 7",Direct definition or recall.
+Explain the difference between finite and infinite sets.,Medium,set_theory_4,"Discrete Mathematics, PDF page 6",Comparison or one-step application.
+Determine whether two sets can be equivalent without being equal and justify your answer.,Hard,set_theory_9,"Discrete Mathematics, PDF page 7","Multi-step derivation, design, tracing or justification."
+Analyze how adding one new element changes the size of a power set.,Hard,set_theory_11,"Discrete Mathematics, PDF page 7","Multi-step derivation, design, tracing or justification."
+Define a symmetric relation.,Easy,relations_2,"Discrete Mathematics, PDF page 9",Direct definition or recall.
+Compare symmetric and transitive relations.,Medium,relations_5,"Discrete Mathematics, PDF page 9",Comparison or one-step application.
+"List the pairs in the square relation from {1,2} to {1,4}.",Medium,relations_6,"Discrete Mathematics, PDF page 8",Comparison or one-step application.
+"Find the missing pair needed for transitivity in {(1,2),(2,3)} and justify it.",Hard,relations_9,"Discrete Mathematics, PDF page 9","Multi-step derivation, design, tracing or justification."
+Define a contradiction in logic.,Easy,propositional_logic_2,"Discrete Mathematics, PDF page 22",Direct definition or recall.
+Explain the difference between disjunction and conjunction.,Medium,propositional_logic_4,"Discrete Mathematics, PDF page 10",Comparison or one-step application.
+Use a truth table to prove that P or not P is a tautology.,Hard,propositional_logic_9,"Discrete Mathematics, PDF page 21","Multi-step derivation, design, tracing or justification."
+Derive the symbolic form of a conditional sentence containing both conjunction and disjunction.,Hard,propositional_logic_11,"Discrete Mathematics, PDF page 14","Multi-step derivation, design, tracing or justification."
+Compare a multiplexer and a demultiplexer.,Medium,combinational_circuits_5,"Computer Organisation and Design, PDF page 16",Comparison or one-step application.
+Name the input of a D flip-flop.,Easy,sequential_circuits_3,"Computer Organisation and Design, PDF page 27",Direct definition or recall.
+Compare synchronous and asynchronous sequential circuits.,Medium,sequential_circuits_5,"Computer Organisation and Design, PDF page 22",Comparison or one-step application.
+Analyze how stored state makes a sequential circuit different from a combinational circuit.,Hard,sequential_circuits_10,"Computer Organisation and Design, PDF page 21","Multi-step derivation, design, tracing or justification."
+What is overflow in integer addition?,Easy,computer_arithmetic_2,"Computer Organisation and Design, PDF page 32",Direct definition or recall.
+What does the most significant bit indicate in signed two's complement?,Easy,computer_arithmetic_3,"Computer Organisation and Design, PDF page 31",Direct definition or recall.

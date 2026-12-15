@@ -1,0 +1,19 @@
+question,topic,group_id,source,rationale
+Explain the difference between finite and infinite sets.,Set Theory,set_theory_4,"Discrete Mathematics, PDF page 6",Uses concepts in the Set Theory source section.
+Explain why equal sets have the same elements.,Set Theory,set_theory_5,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+Use the power set rule to calculate subsets for a five-element set and explain each step.,Set Theory,set_theory_10,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+Explain reflexivity using ordered pairs.,Relations,relations_4,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+"Construct a relation on {1,2,3} that is symmetric but not reflexive and explain why.",Relations,relations_10,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+"Determine all three relation properties for the identity relation on {a,b,c}.",Relations,relations_11,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+When is a conjunction true?,Propositional Logic,propositional_logic_3,"Discrete Mathematics, PDF page 10",Uses concepts in the Propositional Logic source section.
+Translate not raining and going to a party into propositional symbols.,Propositional Logic,propositional_logic_7,"Discrete Mathematics, PDF page 18",Uses concepts in the Propositional Logic source section.
+Use a truth table to prove that P or not P is a tautology.,Propositional Logic,propositional_logic_9,"Discrete Mathematics, PDF page 21",Uses concepts in the Propositional Logic source section.
+Explain why a full adder accepts a carry-in bit.,Combinational Circuits,combinational_circuits_4,"Computer Organisation and Design, PDF page 8",Uses concepts in the Combinational Circuits source section.
+Compare a multiplexer and a demultiplexer.,Combinational Circuits,combinational_circuits_5,"Computer Organisation and Design, PDF page 16",Uses concepts in the Combinational Circuits source section.
+Analyze the output of a 4-to-1 multiplexer for every combination of selection lines.,Combinational Circuits,combinational_circuits_11,"Computer Organisation and Design, PDF page 15",Uses concepts in the Combinational Circuits source section.
+How many bits does one flip-flop store?,Sequential Circuits,sequential_circuits_1,"Computer Organisation and Design, PDF page 28",Uses concepts in the Sequential Circuits source section.
+Compare serial-in serial-out and serial-in parallel-out shift registers.,Sequential Circuits,sequential_circuits_6,"Computer Organisation and Design, PDF page 29",Uses concepts in the Sequential Circuits source section.
+Construct a serial-in parallel-out register from D flip-flops and explain the connections.,Sequential Circuits,sequential_circuits_11,"Computer Organisation and Design, PDF page 29",Uses concepts in the Sequential Circuits source section.
+Explain how subtraction is performed using two's complement addition.,Computer Arithmetic,computer_arithmetic_5,"Computer Organisation and Design, PDF page 32",Uses concepts in the Computer Arithmetic source section.
+Calculate seven minus five using two's complement and justify discarding the carry.,Computer Arithmetic,computer_arithmetic_9,"Computer Organisation and Design, PDF page 32",Uses concepts in the Computer Arithmetic source section.
+Trace every step when adding five and negative two in four-bit arithmetic.,Computer Arithmetic,computer_arithmetic_10,"Computer Organisation and Design, PDF page 31",Uses concepts in the Computer Arithmetic source section.

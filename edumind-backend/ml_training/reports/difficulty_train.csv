@@ -1,0 +1,55 @@
+question,difficulty,group_id,source,rationale
+What is a set?,Easy,set_theory_0,"Discrete Mathematics, PDF page 6",Direct definition or recall.
+Define an empty set.,Easy,set_theory_1,"Discrete Mathematics, PDF page 6",Direct definition or recall.
+What is the cardinality of a finite set?,Easy,set_theory_2,"Discrete Mathematics, PDF page 6",Direct definition or recall.
+Explain why equal sets have the same elements.,Medium,set_theory_5,"Discrete Mathematics, PDF page 7",Comparison or one-step application.
+Compare equivalent sets and equal sets with examples.,Medium,set_theory_6,"Discrete Mathematics, PDF page 7",Comparison or one-step application.
+"List the subsets of the set {a,b}.",Medium,set_theory_7,"Discrete Mathematics, PDF page 7",Comparison or one-step application.
+"Construct a power set for {a,b,c} and justify its cardinality.",Hard,set_theory_8,"Discrete Mathematics, PDF page 7","Multi-step derivation, design, tracing or justification."
+Use the power set rule to calculate subsets for a five-element set and explain each step.,Hard,set_theory_10,"Discrete Mathematics, PDF page 7","Multi-step derivation, design, tracing or justification."
+What is a mathematical relation?,Easy,relations_0,"Discrete Mathematics, PDF page 8",Direct definition or recall.
+Define a reflexive relation.,Easy,relations_1,"Discrete Mathematics, PDF page 9",Direct definition or recall.
+What does transitive mean for a relation?,Easy,relations_3,"Discrete Mathematics, PDF page 9",Direct definition or recall.
+Explain reflexivity using ordered pairs.,Medium,relations_4,"Discrete Mathematics, PDF page 9",Comparison or one-step application.
+"Check whether {(1,2),(2,1)} is symmetric.",Medium,relations_7,"Discrete Mathematics, PDF page 9",Comparison or one-step application.
+"Analyze whether {(1,1),(2,2),(1,2)} is reflexive and symmetric on {1,2}.",Hard,relations_8,"Discrete Mathematics, PDF page 9","Multi-step derivation, design, tracing or justification."
+"Construct a relation on {1,2,3} that is symmetric but not reflexive and explain why.",Hard,relations_10,"Discrete Mathematics, PDF page 9","Multi-step derivation, design, tracing or justification."
+"Determine all three relation properties for the identity relation on {a,b,c}.",Hard,relations_11,"Discrete Mathematics, PDF page 9","Multi-step derivation, design, tracing or justification."
+What is a proposition?,Easy,propositional_logic_0,"Discrete Mathematics, PDF page 13",Direct definition or recall.
+Define a tautology.,Easy,propositional_logic_1,"Discrete Mathematics, PDF page 20",Direct definition or recall.
+When is a conjunction true?,Easy,propositional_logic_3,"Discrete Mathematics, PDF page 10",Direct definition or recall.
+Compare tautology and contingency.,Medium,propositional_logic_5,"Discrete Mathematics, PDF page 23",Comparison or one-step application.
+Evaluate implication when P is true and Q is false.,Medium,propositional_logic_6,"Discrete Mathematics, PDF page 12",Comparison or one-step application.
+Translate not raining and going to a party into propositional symbols.,Medium,propositional_logic_7,"Discrete Mathematics, PDF page 18",Comparison or one-step application.
+"Construct a truth table for (P or Q) and not (P and Q), and classify the expression.",Hard,propositional_logic_8,"Discrete Mathematics, PDF page 24","Multi-step derivation, design, tracing or justification."
+Analyze a compound implication by evaluating every assignment of its propositions.,Hard,propositional_logic_10,"Discrete Mathematics, PDF page 19","Multi-step derivation, design, tracing or justification."
+What is a half adder?,Easy,combinational_circuits_0,"Computer Organisation and Design, PDF page 6",Direct definition or recall.
+Name the outputs of a full subtractor.,Easy,combinational_circuits_1,"Computer Organisation and Design, PDF page 11",Direct definition or recall.
+What is a multiplexer?,Easy,combinational_circuits_2,"Computer Organisation and Design, PDF page 13",Direct definition or recall.
+How many outputs does a 2-to-4 decoder have?,Easy,combinational_circuits_3,"Computer Organisation and Design, PDF page 18",Direct definition or recall.
+Explain why a full adder accepts a carry-in bit.,Medium,combinational_circuits_4,"Computer Organisation and Design, PDF page 8",Comparison or one-step application.
+Calculate the select lines required for an eight-input multiplexer.,Medium,combinational_circuits_6,"Computer Organisation and Design, PDF page 13",Comparison or one-step application.
+Explain the relationship between an encoder and a decoder.,Medium,combinational_circuits_7,"Computer Organisation and Design, PDF page 19",Comparison or one-step application.
+Derive the full-adder sum and carry expressions using logic gates.,Hard,combinational_circuits_8,"Computer Organisation and Design, PDF page 9","Multi-step derivation, design, tracing or justification."
+Construct and explain the truth table for a full subtractor.,Hard,combinational_circuits_9,"Computer Organisation and Design, PDF page 12","Multi-step derivation, design, tracing or justification."
+Design a 2-to-4 decoder using the binary input combinations and justify each output expression.,Hard,combinational_circuits_10,"Computer Organisation and Design, PDF page 18","Multi-step derivation, design, tracing or justification."
+Analyze the output of a 4-to-1 multiplexer for every combination of selection lines.,Hard,combinational_circuits_11,"Computer Organisation and Design, PDF page 15","Multi-step derivation, design, tracing or justification."
+What is a latch?,Easy,sequential_circuits_0,"Computer Organisation and Design, PDF page 23",Direct definition or recall.
+How many bits does one flip-flop store?,Easy,sequential_circuits_1,"Computer Organisation and Design, PDF page 28",Direct definition or recall.
+What is a shift register?,Easy,sequential_circuits_2,"Computer Organisation and Design, PDF page 28",Direct definition or recall.
+Explain how sequential circuits use stored state.,Medium,sequential_circuits_4,"Computer Organisation and Design, PDF page 21",Comparison or one-step application.
+Compare serial-in serial-out and serial-in parallel-out shift registers.,Medium,sequential_circuits_6,"Computer Organisation and Design, PDF page 29",Comparison or one-step application.
+Explain how clock pulses move bits through a shift register.,Medium,sequential_circuits_7,"Computer Organisation and Design, PDF page 28",Comparison or one-step application.
+Design an eight-bit shift register and justify the number of flip-flops needed.,Hard,sequential_circuits_8,"Computer Organisation and Design, PDF page 28","Multi-step derivation, design, tracing or justification."
+Trace a four-bit serial shift register through four clock pulses and explain the bit movement.,Hard,sequential_circuits_9,"Computer Organisation and Design, PDF page 28","Multi-step derivation, design, tracing or justification."
+Construct a serial-in parallel-out register from D flip-flops and explain the connections.,Hard,sequential_circuits_11,"Computer Organisation and Design, PDF page 29","Multi-step derivation, design, tracing or justification."
+What is binary data representation?,Easy,computer_arithmetic_0,"Computer Organisation and Design, PDF page 30",Direct definition or recall.
+Define two's complement.,Easy,computer_arithmetic_1,"Computer Organisation and Design, PDF page 30",Direct definition or recall.
+Calculate the four-bit two's complement of positive five.,Medium,computer_arithmetic_4,"Computer Organisation and Design, PDF page 31",Comparison or one-step application.
+Explain how subtraction is performed using two's complement addition.,Medium,computer_arithmetic_5,"Computer Organisation and Design, PDF page 32",Comparison or one-step application.
+Add the four-bit binary representations of five and two.,Medium,computer_arithmetic_6,"Computer Organisation and Design, PDF page 31",Comparison or one-step application.
+Compare the representation of positive and negative integers.,Medium,computer_arithmetic_7,"Computer Organisation and Design, PDF page 30",Comparison or one-step application.
+Analyze overflow when adding seven and three in four-bit two's complement.,Hard,computer_arithmetic_8,"Computer Organisation and Design, PDF page 32","Multi-step derivation, design, tracing or justification."
+Calculate seven minus five using two's complement and justify discarding the carry.,Hard,computer_arithmetic_9,"Computer Organisation and Design, PDF page 32","Multi-step derivation, design, tracing or justification."
+Trace every step when adding five and negative two in four-bit arithmetic.,Hard,computer_arithmetic_10,"Computer Organisation and Design, PDF page 31","Multi-step derivation, design, tracing or justification."
+Derive why equal operand signs and a different result sign indicate signed addition overflow.,Hard,computer_arithmetic_11,"Computer Organisation and Design, PDF page 32","Multi-step derivation, design, tracing or justification."

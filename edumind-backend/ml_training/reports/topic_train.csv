@@ -1,0 +1,55 @@
+question,topic,group_id,source,rationale
+What is a set?,Set Theory,set_theory_0,"Discrete Mathematics, PDF page 6",Uses concepts in the Set Theory source section.
+Define an empty set.,Set Theory,set_theory_1,"Discrete Mathematics, PDF page 6",Uses concepts in the Set Theory source section.
+What is the cardinality of a finite set?,Set Theory,set_theory_2,"Discrete Mathematics, PDF page 6",Uses concepts in the Set Theory source section.
+Define the power set of a set A.,Set Theory,set_theory_3,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+Compare equivalent sets and equal sets with examples.,Set Theory,set_theory_6,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+"List the subsets of the set {a,b}.",Set Theory,set_theory_7,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+"Construct a power set for {a,b,c} and justify its cardinality.",Set Theory,set_theory_8,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+Determine whether two sets can be equivalent without being equal and justify your answer.,Set Theory,set_theory_9,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+Analyze how adding one new element changes the size of a power set.,Set Theory,set_theory_11,"Discrete Mathematics, PDF page 7",Uses concepts in the Set Theory source section.
+What is a mathematical relation?,Relations,relations_0,"Discrete Mathematics, PDF page 8",Uses concepts in the Relations source section.
+Define a reflexive relation.,Relations,relations_1,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+Define a symmetric relation.,Relations,relations_2,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+What does transitive mean for a relation?,Relations,relations_3,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+Compare symmetric and transitive relations.,Relations,relations_5,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+"List the pairs in the square relation from {1,2} to {1,4}.",Relations,relations_6,"Discrete Mathematics, PDF page 8",Uses concepts in the Relations source section.
+"Check whether {(1,2),(2,1)} is symmetric.",Relations,relations_7,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+"Analyze whether {(1,1),(2,2),(1,2)} is reflexive and symmetric on {1,2}.",Relations,relations_8,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+"Find the missing pair needed for transitivity in {(1,2),(2,3)} and justify it.",Relations,relations_9,"Discrete Mathematics, PDF page 9",Uses concepts in the Relations source section.
+What is a proposition?,Propositional Logic,propositional_logic_0,"Discrete Mathematics, PDF page 13",Uses concepts in the Propositional Logic source section.
+Define a tautology.,Propositional Logic,propositional_logic_1,"Discrete Mathematics, PDF page 20",Uses concepts in the Propositional Logic source section.
+Define a contradiction in logic.,Propositional Logic,propositional_logic_2,"Discrete Mathematics, PDF page 22",Uses concepts in the Propositional Logic source section.
+Explain the difference between disjunction and conjunction.,Propositional Logic,propositional_logic_4,"Discrete Mathematics, PDF page 10",Uses concepts in the Propositional Logic source section.
+Compare tautology and contingency.,Propositional Logic,propositional_logic_5,"Discrete Mathematics, PDF page 23",Uses concepts in the Propositional Logic source section.
+Evaluate implication when P is true and Q is false.,Propositional Logic,propositional_logic_6,"Discrete Mathematics, PDF page 12",Uses concepts in the Propositional Logic source section.
+"Construct a truth table for (P or Q) and not (P and Q), and classify the expression.",Propositional Logic,propositional_logic_8,"Discrete Mathematics, PDF page 24",Uses concepts in the Propositional Logic source section.
+Analyze a compound implication by evaluating every assignment of its propositions.,Propositional Logic,propositional_logic_10,"Discrete Mathematics, PDF page 19",Uses concepts in the Propositional Logic source section.
+Derive the symbolic form of a conditional sentence containing both conjunction and disjunction.,Propositional Logic,propositional_logic_11,"Discrete Mathematics, PDF page 14",Uses concepts in the Propositional Logic source section.
+What is a half adder?,Combinational Circuits,combinational_circuits_0,"Computer Organisation and Design, PDF page 6",Uses concepts in the Combinational Circuits source section.
+Name the outputs of a full subtractor.,Combinational Circuits,combinational_circuits_1,"Computer Organisation and Design, PDF page 11",Uses concepts in the Combinational Circuits source section.
+What is a multiplexer?,Combinational Circuits,combinational_circuits_2,"Computer Organisation and Design, PDF page 13",Uses concepts in the Combinational Circuits source section.
+How many outputs does a 2-to-4 decoder have?,Combinational Circuits,combinational_circuits_3,"Computer Organisation and Design, PDF page 18",Uses concepts in the Combinational Circuits source section.
+Calculate the select lines required for an eight-input multiplexer.,Combinational Circuits,combinational_circuits_6,"Computer Organisation and Design, PDF page 13",Uses concepts in the Combinational Circuits source section.
+Explain the relationship between an encoder and a decoder.,Combinational Circuits,combinational_circuits_7,"Computer Organisation and Design, PDF page 19",Uses concepts in the Combinational Circuits source section.
+Derive the full-adder sum and carry expressions using logic gates.,Combinational Circuits,combinational_circuits_8,"Computer Organisation and Design, PDF page 9",Uses concepts in the Combinational Circuits source section.
+Construct and explain the truth table for a full subtractor.,Combinational Circuits,combinational_circuits_9,"Computer Organisation and Design, PDF page 12",Uses concepts in the Combinational Circuits source section.
+Design a 2-to-4 decoder using the binary input combinations and justify each output expression.,Combinational Circuits,combinational_circuits_10,"Computer Organisation and Design, PDF page 18",Uses concepts in the Combinational Circuits source section.
+What is a latch?,Sequential Circuits,sequential_circuits_0,"Computer Organisation and Design, PDF page 23",Uses concepts in the Sequential Circuits source section.
+What is a shift register?,Sequential Circuits,sequential_circuits_2,"Computer Organisation and Design, PDF page 28",Uses concepts in the Sequential Circuits source section.
+Name the input of a D flip-flop.,Sequential Circuits,sequential_circuits_3,"Computer Organisation and Design, PDF page 27",Uses concepts in the Sequential Circuits source section.
+Explain how sequential circuits use stored state.,Sequential Circuits,sequential_circuits_4,"Computer Organisation and Design, PDF page 21",Uses concepts in the Sequential Circuits source section.
+Compare synchronous and asynchronous sequential circuits.,Sequential Circuits,sequential_circuits_5,"Computer Organisation and Design, PDF page 22",Uses concepts in the Sequential Circuits source section.
+Explain how clock pulses move bits through a shift register.,Sequential Circuits,sequential_circuits_7,"Computer Organisation and Design, PDF page 28",Uses concepts in the Sequential Circuits source section.
+Design an eight-bit shift register and justify the number of flip-flops needed.,Sequential Circuits,sequential_circuits_8,"Computer Organisation and Design, PDF page 28",Uses concepts in the Sequential Circuits source section.
+Trace a four-bit serial shift register through four clock pulses and explain the bit movement.,Sequential Circuits,sequential_circuits_9,"Computer Organisation and Design, PDF page 28",Uses concepts in the Sequential Circuits source section.
+Analyze how stored state makes a sequential circuit different from a combinational circuit.,Sequential Circuits,sequential_circuits_10,"Computer Organisation and Design, PDF page 21",Uses concepts in the Sequential Circuits source section.
+What is binary data representation?,Computer Arithmetic,computer_arithmetic_0,"Computer Organisation and Design, PDF page 30",Uses concepts in the Computer Arithmetic source section.
+Define two's complement.,Computer Arithmetic,computer_arithmetic_1,"Computer Organisation and Design, PDF page 30",Uses concepts in the Computer Arithmetic source section.
+What is overflow in integer addition?,Computer Arithmetic,computer_arithmetic_2,"Computer Organisation and Design, PDF page 32",Uses concepts in the Computer Arithmetic source section.
+What does the most significant bit indicate in signed two's complement?,Computer Arithmetic,computer_arithmetic_3,"Computer Organisation and Design, PDF page 31",Uses concepts in the Computer Arithmetic source section.
+Calculate the four-bit two's complement of positive five.,Computer Arithmetic,computer_arithmetic_4,"Computer Organisation and Design, PDF page 31",Uses concepts in the Computer Arithmetic source section.
+Add the four-bit binary representations of five and two.,Computer Arithmetic,computer_arithmetic_6,"Computer Organisation and Design, PDF page 31",Uses concepts in the Computer Arithmetic source section.
+Compare the representation of positive and negative integers.,Computer Arithmetic,computer_arithmetic_7,"Computer Organisation and Design, PDF page 30",Uses concepts in the Computer Arithmetic source section.
+Analyze overflow when adding seven and three in four-bit two's complement.,Computer Arithmetic,computer_arithmetic_8,"Computer Organisation and Design, PDF page 32",Uses concepts in the Computer Arithmetic source section.
+Derive why equal operand signs and a different result sign indicate signed addition overflow.,Computer Arithmetic,computer_arithmetic_11,"Computer Organisation and Design, PDF page 32",Uses concepts in the Computer Arithmetic source section.

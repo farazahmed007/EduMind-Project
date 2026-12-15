@@ -1,0 +1,29 @@
+{
+  "attempted_questions": 5,
+  "topics": [
+    {
+      "topic": "Unknown",
+      "attempts": 4,
+      "accuracy": 100,
+      "confidence": 0.460875,
+      "difficulty": {
+        "Easy": 3,
+        "Unknown": 1
+      },
+      "conceptual_mistakes": 0
+    },
+    {
+      "topic": "Relations",
+      "attempts": 1,
+      "accuracy": 100,
+      "confidence": 0.596681,
+      "difficulty": {
+        "Easy": 1
+      },
+      "conceptual_mistakes": 0
+    }
+  ],
+  "errors": [],
+  "result": "passed",
+  "note": "Isolated test-only database; quiz generation fixture, no live Ollama call."
+}
